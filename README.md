@@ -1,2 +1,2 @@
-# nis2-grc-tagger-p6
+# VICCA OS – Universal Tagger Module (Python Core)
 
